@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - hifi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card">
+            <!-- Logo Section -->
+            <div class="auth-header">
+                <h1 class="auth-logo">hifi<i class="fa-solid fa-hands"></i></h1>
+                <p class="auth-subtitle">Welcome back to your creative space</p>
+            </div>
+
+            <!-- Login Form -->
+            <form class="auth-form">
+                <div class="form-group">
+                    <input type="email" class="auth-input" placeholder="Email or username" required>
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                </div>
+
+                <div class="form-group">
+                    <input type="password" class="auth-input" placeholder="Password" required>
+                    <i class="fa-solid fa-lock input-icon"></i>
+                </div>
+
+                <button type="submit" class="auth-btn primary" onclick="location.href='./home.html'">
+                    <span >Sign In </span>
+                    
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+               
+
+                <div class="auth-links">
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+            </form>
+
+            <!-- Footer -->
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="sign_up.html" class="switch-link">Sign up</a></p>
+            </div>
+        </div>
+
+        <!-- Side Image -->
+        <div class="auth-image">
+            <div class="image-overlay">
+                <h2>Connect with creatives worldwide</h2>
+                <p>Share your passion, discover inspiration, build your community</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

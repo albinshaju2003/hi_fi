@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile - hifi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body class="basic-edit-body">
+    <div class="basic-edit-container">
+        <div class="basic-edit-card">
+            <h1 class="page-title">Edit Profile</h1>
+            
+            <form class="basic-edit-form">
+                <!-- Current Profile Photo -->
+                <div class="basic-photo-section">
+                    <img src="../neymar_images/393ab158-31c0-4abd-8173-6b5c299abbd0.jpeg" alt="Current Profile Picture" class="current-photo">
+                    <input type="file" class="photo-input" accept="image/*">
+                    <label for="photo-input" class="photo-label">Change Photo</label>
+                </div>
+
+                <!-- Edit Form Fields -->
+                <div class="basic-form-group">
+                    <label>Name:</label>
+                    <input type="text" value="Neymar Jr" class="basic-input">
+                </div>
+
+                <div class="basic-form-group">
+                    <label>Email:</label>
+                    <input type="email" value="neymar@example.com" class="basic-input">
+                </div>
+
+                <div class="basic-form-group">
+                    <label>Age:</label>
+                    <input type="number" value="31" class="basic-input">
+                </div>
+
+                <div class="basic-form-group">
+                    <label>Location:</label>
+                    <input type="text" value="São Paulo, Brazil" class="basic-input">
+                </div>
+
+                <div class="basic-form-group">
+                    <label>Bio:</label>
+                    <textarea class="basic-textarea">Professional footballer playing for PSG and Brazil</textarea>
+                </div>
+
+                <!-- Buttons -->
+                <div class="basic-buttons">
+                    <a href="profile.html" class="basic-cancel-btn">Cancel</a>
+                    <button type="submit" class="basic-save-btn">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

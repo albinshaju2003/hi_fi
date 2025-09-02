@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <!-- bootstrap style-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- boootsrtap script -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<nav class="row navbar bg-body-tertiary fixed-top   ">
+  <div class="container ms-5  fixed-top   w-75">
+    <a class="navbar-brand   " href="#"><h1 >hifi<i class="fa-solid fa-hands"></i></h1></a>
+    
+    <form class="searcher d-flex  ms-auto me-auto " role="search" >
+          <input class="form-control ms-auto me-auto rounded-5  " type="search" placeholder="Search" aria-label="Search"/>
+          
+
+      </form>
+       
+    <button class="navbar-toggler fixed-top   pe-5 mt-3 border-0 " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class=" "><i class="fa-solid fa-circle-user fa-2xl me-5 "></i></span>
+    </button>
+    
+    <div class="offcanvas offcanvas-end " tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header ">
+                     <h1 class="hifi-overlay ">hifi<i class="fa-solid fa-hands"></i></h1>
+
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Profile</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Activity</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Featured Profiles Section -->
+<div class="home-profiles-section">
+    <h2 class="home-profiles-title">Featured Creators</h2>
+    <div class="home-profiles-container">
+        <div class="home-profile-card">
+          
+          <a href="./post_list.html"> <img src="../neymar_images/393ab158-31c0-4abd-8173-6b5c299abbd0.jpeg" alt="Neymar Jr"></a> 
+            <h3>Neymar Jr </h3>
+            <p>Professional Footballer</p>
+        </div>
+        <div class="home-profile-card">
+            <img src="../images/tom_cruise.jpeg" alt="Tom Cruise">
+            <h3>Tom Cruise</h3>
+            <p>Actor & Producer</p>
+        </div>
+        <div class="home-profile-card">
+            <img src="../images/rdj.jpeg" alt="Robert Downey Jr">
+            <h3>Robert Downey Jr</h3>
+            <p>Actor & Philanthropist</p>
+        </div>
+    </div>
+</div>
+
+
+  </body>
+</html>
